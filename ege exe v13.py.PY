@@ -21,7 +21,7 @@ try:
 except ImportError:
     print("Gerekli modüller eksik! Aşağıdakileri kurmayı unutma:\npsutil GPUtil pyttsx3 wikipedia requests beautifulsoup4")
 
-# Windows için msvcrt import
+# Windows için msvcrt import etmek gerekiyor, diğer platformlarda bu modül yok
 if os.name == "nt":
     import msvcrt
 
