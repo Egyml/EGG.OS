@@ -1,0 +1,65 @@
+Ege.exe Kullanım Kılavuzu 
+Program: Ege.exe v11
+Yapımcı: Ege
+Tarih: 2025
+
+Genel Bakış
+Ege.exe, metin tabanlı, komutlarla çalışan kişisel asistan ve eğlence amaçlı çok özellikli bir programdır.
+İçinde notlar, hatırlatıcılar, hesap makinesi, sahte şifre kırıcı simülasyonu, Wikipedia sorguları ve XOX oyunu gibi pek çok modül bulunur.
+
+Kurulum ve Çalıştırma
+Python 3.7+ yüklü bilgisayarda .py dosyasını çalıştırabilirsiniz. Aslında Phyton 3.6 da çalışabilir ama stabil olması için minimum 3.7 ile 3.11.8 arasında çalışır
+
+phyton olarak derlendiğinden kısayol otomatik olarak oluşturulmuştur(bu klasör içinde var) sadece 2 kere tıklayarak çalıştırabilirsiniz.Kısa yollar Ağaç şeklindedir
+
+Python ile çalıştırmak için gereken modüller(eklenti): psutil GPUtil pyttsx3 wikipedia requests beautifulsoup4
+
+
+Modülleri yüklemek için:
+
+pip install psutil GPUtil pyttsx3 wikipedia requests beautifulsoup4 colorama python-chess
+
+Komutlar
+
+Program açıldıktan sonra aşağıdaki komutları yazıp Enter tuşuna basabilirsiniz(v19 için geçerlidir):
+
+
+- saat             : Şu anki saati gösterir.
+- gün              : Bugünün hangi gün olduğunu söyler.
+- motivasyon       : Sana motivasyon mesajı verir.
+- wikipedia <konu> : Wikipedia'dan konu özeti getirir.
+- ebrowser <sorgu> : Google araması yapar (terminal içi).
+- şifre kır        : Tahmini şifre kırma simülasyonu yapar.
+- monitör          : CPU, RAM, GPU kullanımını gösterir.
+- komut geçmişi    : Önceki komutları gösterir.
+- görev yöneticisi : Sahte görev yöneticisi taklidi.
+- araba oyunu      : Basit ASCII araba oyunu.
+- xox              : Yapay zeka ile veya bir arkadaşınla XOX oynarsın
+- hesap makinesi   : Basit hesap makinesi.
+- update           : Kodda syntax kontrolü yapar.
+- exit / quit      : Programı kapatır.
+
+Hata Durumu
+
+Program hata verirse, özel hata ekranı açılır.
+3 defadan fazla hata alınırsa, destek için +905510584380 numarası gösterilir.
+Hata ekranında yeniden başlatma veya kapatma seçenekleri vardır.
+
+Ekstra Bilgiler
+Program komut girişlerinizi komut_log.txt dosyasına kaydeder.
+
+Notlar ve hatırlatıcılar JSON dosyalarında saklanır.
+
+Programın sesli konuşma özelliği opsiyoneldir, pyttsx3 modülüne bağlıdır.
+
+İnternet bağlantısı Wikipedia sorguları için gereklidir.
+
+İletişim
+Herhangi bir sorun veya öneri için:
+Telefon / WhatsApp: +90 551 058 4380
+E-posta: egeyumlu41@gmail.com 
+
+
+
+
+NOT:BU PROGRAMDA HALEN HATALAR VARDIR,ESKİ SÜRÜMLER DOSYASINDAN DAHA ESKİ SÜRÜMLERE ERİŞEBİLİRSİNİZ(EN STABİL SÜRÜM V5 SUNUMA ÇIKABİLEN SÜRÜM V7 ŞU ANKİ KISAYOLA ATALI OLAN V9)
